@@ -1,0 +1,148 @@
+2025-11-11 15:03:51,829 - __main__ - INFO - Starting e-newspaper image scraper
+2025-11-11 15:03:51,830 - src.config - INFO - Configuration loaded successfully
+2025-11-11 15:03:51,843 - __main__ - INFO - Scraping URL: https://epaper.patrika.com/
+2025-11-11 15:03:51,843 - __main__ - INFO - Starting image scraping
+2025-11-11 15:03:58,669 - src.scraper - INFO - Loading page with Selenium: https://epaper.patrika.com/
+2025-11-11 15:04:00,316 - src.scraper - INFO - Found 12 <img> tags with Selenium
+2025-11-11 15:04:02,464 - src.scraper - INFO - Scraped 7 valid image URLs with Selenium
+2025-11-11 15:04:02,465 - __main__ - INFO - Found 7 images
+2025-11-11 15:04:02,465 - __main__ - INFO - Starting download of 7 images
+2025-11-11 15:04:03,047 - src.downloader - INFO - Downloaded image_1.jpg from https://epaper.patrika.com//img/mag_fullview.png
+2025-11-11 15:04:03,575 - src.downloader - INFO - Downloaded image_2.jpg from https://epaper.patrika.com//img/logo.png
+2025-11-11 15:04:04,106 - src.downloader - INFO - Downloaded wait-sending.gif from https://epaper.patrika.com///img//wait-sending.gif
+2025-11-11 15:04:04,636 - src.downloader - INFO - Downloaded image_4.jpg from https://epaper.patrika.com//img/thumbnailview.jpg
+2025-11-11 15:04:05,165 - src.downloader - INFO - Downloaded image_5.jpg from https://epaper.patrika.com//img/fullview.jpg
+2025-11-11 15:04:05,697 - src.downloader - INFO - Downloaded image_6.jpg from https://epaper.patrika.com//img/listview.jpg
+2025-11-11 15:04:06,219 - src.downloader - INFO - Downloaded logo.png from https://epaper.patrika.com//img/logo/logo.png
+2025-11-11 15:04:06,222 - __main__ - INFO - Image scraping and downloading completed successfully
+2025-11-11 15:05:20,397 - __main__ - INFO - Starting e-newspaper image scraper
+2025-11-11 15:05:20,398 - src.config - INFO - Configuration loaded successfully
+2025-11-11 15:05:20,409 - __main__ - INFO - Scraping URL: https://epaper.patrika.com/
+2025-11-11 15:05:20,409 - __main__ - INFO - Starting image scraping
+2025-11-11 15:05:21,014 - src.scraper - INFO - HTTP Status: 200
+2025-11-11 15:05:21,014 - src.scraper - INFO - Page content length: 82757 characters
+2025-11-11 15:05:21,043 - src.scraper - INFO - Found 12 <img> tags
+2025-11-11 15:05:21,044 - src.scraper - INFO - Scraped 7 valid image URLs
+2025-11-11 15:05:21,046 - __main__ - INFO - Found 7 images
+2025-11-11 15:05:21,047 - __main__ - INFO - Starting download of 7 images
+2025-11-11 15:05:21,566 - src.downloader - INFO - Downloaded image_1.jpg from https://epaper.patrika.com//img/logo.png
+2025-11-11 15:05:22,080 - src.downloader - INFO - Downloaded image_2.jpg from https://epaper.patrika.com//img/thumbnailview.jpg
+2025-11-11 15:05:22,596 - src.downloader - INFO - Downloaded image_3.jpg from https://epaper.patrika.com//img/mag_fullview.png
+2025-11-11 15:05:23,124 - src.downloader - INFO - Downloaded wait-sending.gif from https://epaper.patrika.com///img//wait-sending.gif
+2025-11-11 15:05:23,651 - src.downloader - INFO - Downloaded image_5.jpg from https://epaper.patrika.com//img/listview.jpg
+2025-11-11 15:05:24,171 - src.downloader - INFO - Downloaded image_6.jpg from https://epaper.patrika.com//img/fullview.jpg
+2025-11-11 15:05:24,672 - src.downloader - INFO - Downloaded logo.png from https://epaper.patrika.com//img/logo/logo.png
+2025-11-11 15:05:24,674 - __main__ - INFO - Image scraping and downloading completed successfully
+2025-11-11 15:08:07,462 - __main__ - INFO - Starting e-newspaper image scraper
+2025-11-11 15:08:07,464 - src.config - INFO - Configuration loaded successfully
+2025-11-11 15:08:07,476 - __main__ - INFO - Scraping e-newspaper content from: https://epaper.patrika.com/delhi/2025-11-11
+2025-11-11 15:08:07,476 - __main__ - INFO - Starting image scraping
+2025-11-11 15:08:08,976 - src.scraper - INFO - Loading e-newspaper page: https://epaper.patrika.com/delhi/2025-11-11
+2025-11-11 15:08:24,484 - src.scraper - WARNING - Timeout waiting for images: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6de0a7a05
+	0x7ff6de0a7a60
+	0x7ff6dde216ad
+	0x7ff6dde7a13e
+	0x7ff6dde7a44c
+	0x7ff6ddecebe7
+	0x7ff6ddecb8fb
+	0x7ff6dde6b068
+	0x7ff6dde6be93
+	0x7ff6de3629a0
+	0x7ff6de35ce20
+	0x7ff6de37cc15
+	0x7ff6de0c309e
+	0x7ff6de0cad8f
+	0x7ff6de0b0be4
+	0x7ff6de0b0d9f
+	0x7ff6de0967f8
+	0x7ffb5681e8d7
+	0x7ffb577ec53c
+
+2025-11-11 15:08:24,492 - src.scraper - INFO - Found 0 <img> tags
+2025-11-11 15:08:26,677 - src.scraper - INFO - Scraped 0 e-newspaper image URLs
+2025-11-11 15:08:26,678 - __main__ - WARNING - No e-newspaper images found on the page
+2025-11-11 15:09:02,259 - __main__ - INFO - Starting e-newspaper image scraper
+2025-11-11 15:09:02,260 - src.config - INFO - Configuration loaded successfully
+2025-11-11 15:09:02,272 - __main__ - INFO - Scraping e-newspaper content from: https://epaper.patrika.com/
+2025-11-11 15:09:02,272 - __main__ - INFO - Starting image scraping
+2025-11-11 15:09:03,656 - src.scraper - INFO - Loading e-newspaper page: https://epaper.patrika.com/
+2025-11-11 15:09:04,853 - src.scraper - INFO - Page content loaded
+2025-11-11 15:09:08,598 - src.scraper - INFO - Found 30 <img> tags
+2025-11-11 15:09:10,742 - src.scraper - INFO - Scraped 0 e-newspaper image URLs
+2025-11-11 15:09:10,743 - __main__ - WARNING - No e-newspaper images found on the page
+2025-11-11 15:09:44,306 - __main__ - INFO - Starting e-newspaper image scraper
+2025-11-11 15:09:44,308 - src.config - INFO - Configuration loaded successfully
+2025-11-11 15:09:44,320 - __main__ - INFO - Scraping e-newspaper content from: https://epaper.patrika.com/
+2025-11-11 15:09:44,321 - __main__ - INFO - Starting image scraping
+2025-11-11 15:09:45,814 - src.scraper - INFO - Loading e-newspaper page: https://epaper.patrika.com/
+2025-11-11 15:09:47,113 - src.scraper - INFO - Page content loaded
+2025-11-11 15:09:50,809 - src.scraper - INFO - Found 30 <img> tags
+2025-11-11 15:09:52,942 - src.scraper - INFO - Scraped 0 e-newspaper image URLs
+2025-11-11 15:09:52,943 - __main__ - WARNING - No e-newspaper images found on the page
+2025-11-11 15:12:40,427 - __main__ - INFO - Starting e-newspaper image scraper
+2025-11-11 15:12:40,428 - src.config - INFO - Configuration loaded successfully
+2025-11-11 15:12:40,440 - __main__ - INFO - Scraping e-newspaper content from: https://epaper.patrika.com/
+2025-11-11 15:12:40,441 - __main__ - INFO - Starting image scraping
+2025-11-11 15:12:41,916 - src.scraper - INFO - Loading e-newspaper page: https://epaper.patrika.com/
+2025-11-11 15:12:48,216 - src.scraper - INFO - No edition selection needed or failed: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff624137a05
+	0x7ff624137a60
+	0x7ff623eb16ad
+	0x7ff623f0a13e
+	0x7ff623f0a44c
+	0x7ff623f5ebe7
+	0x7ff623f5b8fb
+	0x7ff623efb068
+	0x7ff623efbe93
+	0x7ff6243f29a0
+	0x7ff6243ece20
+	0x7ff62440cc15
+	0x7ff62415309e
+	0x7ff62415ad8f
+	0x7ff624140be4
+	0x7ff624140d9f
+	0x7ff6241267f8
+	0x7ffb5681e8d7
+	0x7ffb577ec53c
+
+2025-11-11 15:12:48,230 - src.scraper - INFO - Page content loaded
+2025-11-11 15:12:48,316 - src.scraper - INFO - Found 39 <img> tags
+2025-11-11 15:12:50,473 - src.scraper - INFO - Scraped 30 e-newspaper image URLs
+2025-11-11 15:12:50,474 - __main__ - INFO - Found 30 e-newspaper images
+2025-11-11 15:12:50,474 - __main__ - INFO - Starting download of 30 images
+2025-11-11 15:12:51,039 - src.downloader - INFO - Downloaded ab745247_09_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_09/ab745247_09_tn.jpg
+2025-11-11 15:12:51,533 - src.downloader - INFO - Downloaded 3e7abad7_03_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_03/3e7abad7_03_tn.jpg
+2025-11-11 15:12:52,091 - src.downloader - INFO - Downloaded image_3.jpg from https://epaper.patrika.com//img/thumbnailview.jpg
+2025-11-11 15:12:52,576 - src.downloader - INFO - Downloaded 7d90f772_07_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_07/7d90f772_07_tn.jpg
+2025-11-11 15:12:53,104 - src.downloader - INFO - Downloaded image_5.jpg from https://epaper.patrika.com//img/mag_fullview.png
+2025-11-11 15:12:53,635 - src.downloader - INFO - Downloaded image_6.jpg from https://epaper.patrika.com//img/fullview.jpg
+2025-11-11 15:12:54,126 - src.downloader - INFO - Downloaded 3f40aa67_04_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_04/3f40aa67_04_tn.jpg
+2025-11-11 15:12:54,609 - src.downloader - INFO - Downloaded dcabc09d_10_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_10/dcabc09d_10_tn.jpg
+2025-11-11 15:12:55,081 - src.downloader - INFO - Downloaded 17ab07b1_12_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_12/17ab07b1_12_tn.jpg
+2025-11-11 15:12:55,575 - src.downloader - INFO - Downloaded 5285e6c2_18_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_18/5285e6c2_18_tn.jpg
+2025-11-11 15:12:56,125 - src.downloader - INFO - Downloaded 0359eefb_17_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_17/0359eefb_17_tn.jpg
+2025-11-11 15:12:56,646 - src.downloader - INFO - Downloaded 740e8895_15_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_15/740e8895_15_tn.jpg
+2025-11-11 15:12:57,141 - src.downloader - INFO - Downloaded 0fe42562_05_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_05/0fe42562_05_tn.jpg
+2025-11-11 15:12:57,697 - src.downloader - INFO - Downloaded image_14.jpg from https://epaper.patrika.com//img/missing-image-logo.jpg
+2025-11-11 15:12:58,189 - src.downloader - INFO - Downloaded e1425f60_02_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_02/e1425f60_02_tn.jpg
+2025-11-11 15:12:58,710 - src.downloader - INFO - Downloaded 14cb2703_11_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_11/14cb2703_11_tn.jpg
+2025-11-11 15:12:59,269 - src.downloader - INFO - Downloaded logo.png from https://epaper.patrika.com//img/logo/logo.png
+2025-11-11 15:12:59,776 - src.downloader - INFO - Downloaded 91842e12_2625097_P_19_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_01/91842e12_2625097_P_19_tn.jpg
+2025-11-11 15:13:00,347 - src.downloader - INFO - Downloaded b39ec7ea_08_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_08/b39ec7ea_08_tn.jpg
+2025-11-11 15:13:00,943 - src.downloader - INFO - Downloaded 91842e12_01.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_01/91842e12_01.jpg
+2025-11-11 15:13:01,446 - src.downloader - INFO - Downloaded 91842e12_2625097_P_26_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_01/91842e12_2625097_P_26_tn.jpg
+2025-11-11 15:13:02,008 - src.downloader - INFO - Downloaded wait-sending.gif from https://epaper.patrika.com///img//wait-sending.gif
+2025-11-11 15:13:02,510 - src.downloader - INFO - Downloaded 332a5cbf_13_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_13/332a5cbf_13_tn.jpg
+2025-11-11 15:13:03,028 - src.downloader - INFO - Downloaded 12b83fe6_14_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_14/12b83fe6_14_tn.jpg
+2025-11-11 15:13:03,593 - src.downloader - INFO - Downloaded image_25.jpg from https://epaper.patrika.com//img/listview.jpg
+2025-11-11 15:13:04,099 - src.downloader - INFO - Downloaded 56a8d9f8_16_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_16/56a8d9f8_16_tn.jpg
+2025-11-11 15:13:04,593 - src.downloader - INFO - Downloaded 91842e12_2625097_P_1_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_01/91842e12_2625097_P_1_tn.jpg
+2025-11-11 15:13:05,143 - src.downloader - INFO - Downloaded image_28.jpg from https://epaper.patrika.com//img/logo.png
+2025-11-11 15:13:05,703 - src.downloader - INFO - Downloaded 91842e12_01_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_01/91842e12_01_tn.jpg
+2025-11-11 15:13:06,215 - src.downloader - INFO - Downloaded b83dc7fb_06_tn.jpg from https://rpfs.patrika.com/RP/2025/11/11/RPJprCity/5_06/b83dc7fb_06_tn.jpg
+2025-11-11 15:13:06,218 - __main__ - INFO - E-newspaper image scraping and downloading completed successfully
